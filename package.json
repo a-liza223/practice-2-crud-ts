@@ -1,0 +1,24 @@
+{
+  "name": "practice-2-crud-ts",
+  "version": "1.0.0",
+  "description": "Car Catalog CRUD with Inquirer - Practical Work #2",
+  "main": "dist/index.js",
+  "scripts": {
+    "dev": "ts-node src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js"
+  },
+  "keywords": [
+    "typescript",
+    "inquirer",
+    "crud"
+  ],
+  "author": "Your Name",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/inquirer": "^8.2.6",
+    "@types/node": "^20.0.0",
+    "ts-node": "^10.9.0",
+    "typescript": "^5.0.0"
+  }
+}
